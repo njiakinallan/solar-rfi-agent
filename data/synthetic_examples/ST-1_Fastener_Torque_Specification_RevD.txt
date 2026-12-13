@@ -1,0 +1,20 @@
+Sunvale ST-1 Fastener Torque Specification
+SYNTHETIC DEMONSTRATION DOCUMENT - FICTIONAL PRODUCT - NOT FOR ENGINEERING USE
+Manufacturer: Sunvale Tracker Systems (fictional)
+Product: ST-1 Single-Axis Tracker
+Revision: D
+Date: 2024-11-01
+
+1 Torque Table
+M8 module clamp bolt: 16 N·m.
+M12 bearing housing bolt: 85 N·m.
+M16 torque tube splice bolt: 200 N·m.
+M20 slew drive mounting bolt: 380 N·m.
+
+2 Fastener Grade and Substitution
+All structural bolts are property class 8.8, hot-dip galvanized. Substitution of fasteners of a different
+grade, coating or length is not permitted without written approval from the manufacturer.
+
+3 Torque Verification
+Use a calibrated torque wrench. Verify the torque on at least 10% of connections in each block and record
+the results on the quality control checklist.

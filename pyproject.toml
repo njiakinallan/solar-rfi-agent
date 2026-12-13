@@ -1,0 +1,11 @@
+[project]
+name = "solar-rfi-agent"
+version = "1.0.0"
+description = "Local, free and open-source AI assistant for solar tracker construction RFIs"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

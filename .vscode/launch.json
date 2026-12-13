@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Solar RFI Agent (Streamlit)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app.py", "--server.address", "localhost", "--browser.gatherUsageStats", "false"],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "Load synthetic demo data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/load_demo_data.py",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Run evaluation (no LLM)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_evaluation.py",
+      "args": ["--no-llm"],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

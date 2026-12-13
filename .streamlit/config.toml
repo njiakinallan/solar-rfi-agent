@@ -1,0 +1,11 @@
+[server]
+address = "localhost"          # local only - not exposed to the network
+headless = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"

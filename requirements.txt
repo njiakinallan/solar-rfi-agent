@@ -1,0 +1,13 @@
+# Solar RFI Agent - all dependencies are free and open source (no API keys, no billing).
+# Tested on Windows 11 with Python 3.14 (CPU only). Exact tested versions: requirements-lock.txt
+streamlit>=1.50,<2
+chromadb>=1.0,<2
+sentence-transformers>=3.0
+torch>=2.4                  # CPU build is sufficient; installed automatically by sentence-transformers
+pymupdf>=1.24               # PDF text extraction (AGPL-3.0)
+python-docx>=1.1
+pandas>=2.2
+openpyxl>=3.1               # .xlsx reading/writing for pandas
+requests>=2.31              # talks to the LOCAL Ollama server only
+python-dotenv>=1.0
+pytest>=8.0
